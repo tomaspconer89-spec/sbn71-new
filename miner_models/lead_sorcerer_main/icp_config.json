@@ -3,10 +3,16 @@
   "icp_text": "Small startup advisory and consulting firms with founder and advisor contact information for business development and partnership opportunities.",
   "queries": [
     "startup advisory services founder contact",
-    "business consulting firm advisor email"
+    "business consulting firm advisor email",
+    "SaaS startup CEO contact information",
+    "venture consulting firm partner email",
+    "small business advisory firm team page",
+    "tech startup founder contact page",
+    "management consulting firm director email",
+    "digital marketing agency founder contact"
   ],
-  "specific_urls": ["https://www.founderadvisors.tech/"],
-  "default_contact_linkedin": "https://www.linkedin.com/in/rogertoennis/",
+  "specific_urls": [],
+  "default_contact_linkedin": "",
   "required_fields": {
     "company": ["name", "industry", "sub_industry"],
     "contact": ["email", "job_title", "full_name"]
